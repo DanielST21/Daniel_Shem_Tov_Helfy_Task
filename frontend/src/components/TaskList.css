@@ -1,0 +1,69 @@
+.carousel-window {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.carousel-track {
+  display: flex;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 4px;
+}
+
+.task-card {
+  padding: 28px;
+  border: 1px solid #e4e8ee;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.carousel-controls span {
+  color: #626f80;
+  font-size: 14px;
+}
+
+.priority {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.priority-low {
+  background: #e8f2ec;
+  color: #336647;
+}
+
+.priority-medium {
+  background: #fff3db;
+  color: #805d18;
+}
+
+.priority-high {
+  background: #fbe9e7;
+  color: #a13d35;
+}
+
+@media (max-width: 480px) {
+  .task-card {
+    padding: 18px;
+  }
+
+  .carousel-controls {
+    gap: 12px;
+  }
+}
